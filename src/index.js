@@ -2,5 +2,5 @@ function sayHi(name) {
   return `Hello ${name}`
 }
 
-// comments go here
+// testing pr ruleset
 module.exports = sayHi
