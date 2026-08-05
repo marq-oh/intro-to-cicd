@@ -4,4 +4,3 @@ function sayHi(name) {
 
 // comments go here
 module.exports = sayHi
-``
