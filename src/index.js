@@ -2,5 +2,5 @@ function sayHi(name) {
   return `Hello there ${name}`
 }
 
-// test comment
+// comments go here
 module.exports = sayHi
